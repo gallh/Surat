@@ -1,0 +1,6 @@
+{
+  "name": "Agenda Surat — Persuratan Otomatis",
+  "description": "Aplikasi buku agenda persuratan dengan pengisian otomatis nomor urut, tanggal surat, nomor surat, pengirim, perihal, tindak lanjut, keterangan, dan kategori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

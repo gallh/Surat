@@ -1,0 +1,15 @@
+[
+  {
+    "id": "seed-001",
+    "noUrut": 1,
+    "tanggalSurat": "02/01/2026",
+    "nomorSurat": "005/001/2026",
+    "alamatPengirim": "Instansi Pengirim",
+    "perihalSurat": "Contoh Surat Undangan Rapat Koordinasi",
+    "tindakLanjut": "1. Petugas 1   2. Petugas 2",
+    "keterangan": "Rapat 5 Januari 2026",
+    "kategori": "Undangan",
+    "createdAt": "2026-01-02T08:00:00.000Z",
+    "updatedAt": "2026-01-02T08:00:00.000Z"
+  }
+]
